@@ -47,4 +47,4 @@ CSV: service,depends_on,deploy_count
 ## Related
 
 - Article 29: "Microservices vs Monolith: When to Split, When to Consolidate"
-- XERJ Corpus Hub: not yet selected
+- XERJ Corpus Hub: corpus live on the hub, whole repository at a pinned commit, agreed 2026-10-30
